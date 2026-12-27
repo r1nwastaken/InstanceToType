@@ -124,4 +124,4 @@ To add classes from a Roblox update, download `globalTypes.d.luau` from
 
 ## License
 
-MIT
+[MIT](LICENSE)
