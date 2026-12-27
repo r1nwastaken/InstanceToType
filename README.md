@@ -2,6 +2,8 @@
 
 A Roblox Studio plugin that turns the objects you select into a Luau type.
 
+![A car in Explorer next to the type made from it](screenshots/1-cover.png)
+
 Select several similar objects and you get **one type that fits all of them**. Whatever some of them
 lack is marked with `?`, with a comment that says which ones:
 
@@ -16,7 +18,15 @@ export type Car = Model & {
 }
 ```
 
+![Three selected cars and the one type that fits all of them](screenshots/2-one-type-for-all.png)
+
+With the type in your script, Studio suggests the names of your own objects:
+
+![Autocomplete suggesting FrontLeft and FrontRight after car.Wheels.](screenshots/3-autocomplete.png)
+
 ## How to use
+
+![Select objects, press the button, then Select All and Ctrl+C](screenshots/4-how-to-use.png)
 
 1. Select one or more objects in Explorer.
 2. Press **Convert Instance To Type** in the Plugins tab.
@@ -47,6 +57,8 @@ In the window you can also:
 | Duplicate names, Names without Latin letters or digits, Very large file | Whether Output tells you about these, and whether they stop the conversion |
 | Name case | PascalCase, camelCase, snake_case, UPPER_SNAKE_CASE or lowercase |
 
+![The same car with Split nested types off and on](screenshots/5-settings.png)
+
 ## Good to know
 
 - When a parent has several children with the same name, only the first one is used.
@@ -55,6 +67,8 @@ In the window you can also:
 - The type is a snapshot. Convert again after you change the objects.
 
 ## Performance
+
+![A type with 1,442 lines made from 1,220 objects](screenshots/6-big-models.png)
 
 Measured in Roblox Studio on a Ryzen 5 5600X with `tests/benchmark.luau`.
 
